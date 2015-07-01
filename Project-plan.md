@@ -5,7 +5,7 @@ Things to test: Control, basic mechanics, basic story
 Debugging & updates: to July 11
 #Prototype 1:
 - 3 screens
-- Move, get item, use item on item (change sprite).
+- _Move_, _get item_, use item on item (change sprite).
 - Story text, skip button
 - Character, items images & information
 - Tutorial
