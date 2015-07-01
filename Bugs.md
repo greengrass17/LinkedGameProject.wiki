@@ -1,0 +1,1 @@
+Still pick up item on collide after cancel
