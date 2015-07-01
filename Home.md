@@ -1,7 +1,7 @@
 #To do list
 - Get 1 room ready (mechanics, story, UI, …) for testing
 - Distribution for testing: Online?
- - Items portal: stand on button to open the gate, drag an item on the gate to transport it. Can only transport from top to bottom.
+- Items portal: stand on button to open the gate, drag an item on the gate to transport it. Can only transport from top to bottom.
 
 #Suggestions
 Change player control
