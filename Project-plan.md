@@ -1,0 +1,12 @@
+#Milestones
+Finish 1st prototype: July 4
+Testing start: July 4
+Things to test: Control, basic mechanics, basic story
+Debugging & updates: to July 11
+#Prototype 1:
+- 3 screens
+- Move, get item, use item on item (change sprite).
+- Story text, skip button
+- Character, items images & information
+- Tutorial
+- Independent camera scrolling (Top and Bottom)
